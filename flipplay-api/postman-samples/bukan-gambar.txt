@@ -1,0 +1,2 @@
+Ini file teks biasa, bukan gambar.
+Dipakai untuk menguji validasi upload (harus ditolak 422).
